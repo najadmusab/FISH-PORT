@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fish Marketplace</title>
+  <link rel="stylesheet" href="fish.css" />
+</head>
+<body>
+
+  <!-- Intro Animation -->
+  <div id="intro">
+    <div class="fish-logo">🐟</div>
+    <h1 class="intro-title">FISH PORT</h1>
+  </div>
+
+  <!-- Main Website -->
+  <div id="main" class="hidden">
+
+    <!-- Navbar -->
+    <nav class="navbar">
+      <div class="nav-left">
+        <button id="menuToggle" class="menu-btn">☰</button>
+        <span class="nav-logo">🐠</span>
+        <h2>Fish Market</h2>
+      </div>
+      <ul class="nav-links">
+        <li><a href="#">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="seller.html">Seller</a></li>
+        <li><a href="signin.html">Sign-In</a></li>
+      </ul>
+    </nav>
+
+    <!-- Sidebar -->
+<!-- Sidebar -->
+<div id="sidebar" class="sidebar">
+  <button id="closeSidebar" class="close-btn">✖</button>
+  <ul>
+    <li><a href="index.html">🏠 Home</a></li>
+    <li><a href="seller.html">🐟 My Fishes</a></li>
+    <li><a href="cart.html">🛒 Cart</a></li>
+    <li><a href="settings.html">⚙️ Settings</a></li>
+    <li><a href="signin.html" id="logoutLink">🚪 Logout</a></li>
+  </ul>
+</div>
+
+<!-- Button to open Sidebar -->
+<button id="openSidebar" class="open-btn">☰</button>
+
+
+
+    <!-- Main Content -->
+    <div class="content">
+
+      <!-- Hero Section -->
+      <section class="hero">
+        <img src="main-fish.jpg" alt="Main Fish" class="hero-img" />
+      
+        <div class="search-box">
+          <input type="text" placeholder="Search fish or location..." />
+          <button>Search</button>
+          
+        </div>
+      </section>
+
+      <!-- Fish Listings -->
+      <section class="fish-listings" id="fishListings">
+        
+        <!-- JS will dynamically populate fish cards -->
+         
+      </section>
+    </div>
+  </div>
+  <script src="fish.js"></script>
+  <!-- add this script last in body of all pages -->
+<script src="https://cdn.jsdelivr.net/npm/jwt-decode/build/jwt-decode.min.js"></script>
+<script src="main.js"></script>
+
+</body>
+</html>
+

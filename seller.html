@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seller - Fish Market</title>
+  <link rel="stylesheet" href="fish.css" />
+</head>
+<body class="seller-body">
+
+  <nav class="navbar">
+    <div class="nav-left">
+      <span class="nav-logo">🐠</span>
+      <h2>Fish Market</h2>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+    </ul>
+  </nav>
+
+  <section class="seller-section">
+    <h1>Seller Dashboard</h1>
+    <p>Upload your fish details below:</p>
+
+    <form id="fishForm">
+      <h2>Shop Information</h2>
+      <label for="shopName">Shop Name:</label>
+      <input type="text" id="shopName" required />
+
+      <label for="fishLocation">Location:</label>
+      <input type="text" id="fishLocation" required />
+
+      <label for="phone">Phone:</label>
+      <input type="tel" id="phone" required />
+
+      <h2>Fish Information</h2>
+      <label for="fishName">Fish Name:</label>
+      <input type="text" id="fishName" required />
+
+      <label for="fishPrice">Price (₹):</label>
+      <input type="number" id="fishPrice" required />
+
+      <label for="fishWeight">Weight (kg):</label>
+      <input type="number" id="fishWeight" step="0.01" />
+
+      <label for="fishImage">Upload Image:</label>
+      <input type="file" id="fishImage" accept="image/*" required />
+
+      <div class="buttons">
+        <button type="button" id="addFish">Add Fish</button>
+        <button type="button" id="resetFish">New Item</button>
+      </div>
+    </form>
+
+    <p class="note">After submitting, your fish will appear on the main page!</p>
+    <h2>Your Added Fishes</h2>
+<div id="sellerFishList" class="seller-fish-list"></div>
+<button id="viewMyFishes" class="view-fishes-btn">👀 View My Fishes</button>
+
+<div id="sellerFishList" class="seller-fish-list" style="display: none;"></div>
+
+
+  </section>
+
+  <script src="fish.js"></script>
+</body>
+</html>
+
+

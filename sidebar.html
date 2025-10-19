@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sidebar Test</title>
+<style>
+body { margin: 0; font-family: sans-serif; }
+.navbar { background: #222; color: #fff; padding: 15px; display: flex; justify-content: space-between; align-items: center; }
+#menuBtn { font-size: 24px; cursor: pointer; background: #00ffc6; border: none; padding: 5px 10px; }
+.sidebar { position: fixed; top:0; left:-250px; width:250px; height:100%; background:#333; transition:left 0.3s; padding-top:60px; z-index:999; }
+.sidebar.active { left:0; }
+.sidebar a { display:block; padding:15px; color:#fff; text-decoration:none; }
+.sidebar a:hover { background:#00ffc6; color:#000; }
+.closeBtn { position:absolute; top:10px; right:10px; font-size:24px; background:none; border:none; color:#fff; cursor:pointer; }
+main { padding:20px; margin-top:60px; }
+</style>
+</head>
+<body>
+
+<div class="navbar">
+  <h2>🐟 Fish Market</h2>
+  <button id="menuBtn">☰</button>
+</div>
+
+<div id="sidebar" class="sidebar">
+  <button class="closeBtn" id="closeBtn">✖</button>
+  <a href="#">Home</a>
+  <a href="#">Seller</a>
+  <a href="#">Settings</a>
+  <a href="#">Orders</a>
+</div>
+
+<main>
+  <h1>Sidebar Test</h1>
+  <p>Click ☰ to open sidebar</p>
+</main>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  const menuBtn = document.getElementById("menuBtn");
+  const sidebar = document.getElementById("sidebar");
+  const closeBtn = document.getElementById("closeBtn");
+
+  menuBtn.addEventListener("click", () => sidebar.classList.add("active"));
+  closeBtn.addEventListener("click", () => sidebar.classList.remove("active"));
+});
+</script>
+</body>
+</html>

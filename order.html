@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Order - Fish Market</title>
+  <link rel="stylesheet" href="fish.css" />
+</head>
+<body class="order-body">
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-left">
+      <span class="nav-logo">🐠</span>
+      <h2>Fish Market</h2>
+    </div>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="seller.html">Seller</a></li>
+    </ul>
+  </nav>
+
+  <section class="order-section">
+    <h1>🧾 Confirm Your Order</h1>
+
+    <div class="order-content">
+      <!-- Customer Info -->
+      <div class="customer-info">
+        <h2>Customer Details</h2>
+        <label>Name:</label>
+        <input type="text" id="custName" placeholder="Enter your name" required />
+
+        <label>Phone Number:</label>
+        <input type="tel" id="custPhone" placeholder="Enter phone number" required />
+
+        <label>Delivery Location:</label>
+        <input type="text" id="custAddress" placeholder="Your delivery address" required />
+
+        <div class="popular-places">
+          <p><strong>Popular Nearby:</strong></p>
+          <button class="place-btn">Marina Beach, Chennai</button>
+          <button class="place-btn">Fort Kochi, Kerala</button>
+          <button class="place-btn">Besant Nagar, Chennai</button>
+          <button class="place-btn">Mattancherry, Kochi</button>
+        </div>
+      </div>
+
+      <!-- Order Summary -->
+      <div class="order-summary">
+        <h2>Your Order</h2>
+        <div id="orderItem"></div>
+        <h3 id="totalAmount"></h3>
+        <button id="confirmOrder">✅ Confirm & Send to WhatsApp</button>
+      </div>
+    </div>
+  </section>
+
+  <script src="fish.js"></script>
+  <script src="order.js"></script>
+</body>
+</html>
